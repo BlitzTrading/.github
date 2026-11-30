@@ -20,7 +20,7 @@ Supported: Bybit · Gate · KuCoin · Bitget · BingX · Hyperliquid (Hyperliqui
 ### Follow Blitz
 
 - YouTube: [24/7 live bot](https://www.youtube.com/@BlitzTradingLive/live) · [Blitz Live Bot](https://www.youtube.com/@BlitzTradingLive) · [Español](https://www.youtube.com/@BlitzCriptoES)
-- Telegram: [Official](https://t.me/Official_Blitz_Trading_bot) · [Live updates](https://t.me/BlitzTradingLive)
+- Telegram: [Guide bot](https://t.me/BlitzTradingGuide_bot) · [Support](https://t.me/Blitz_Help)
 - X: [@Blitz_Market_Up](https://x.com/Blitz_Market_Up)
 - Threads: [@blitz_partner](https://www.threads.com/@blitz_partner) · [@blitz_espanol](https://www.threads.com/@blitz_espanol) (Español)
 - Instagram: [@blitz_trading2026](https://www.instagram.com/blitz_trading2026/) · [@blitz_espanol](https://www.instagram.com/blitz_espanol/) (Español)
